@@ -2,7 +2,7 @@
 
 I go by Cbas when the username’s available.
 
-I’m a security engineer in the making, currently working on my master’s in Information Security at Cal Poly Pomona.
+I’m a security engineer in the making, currently working on my master’s in Information Security at Cal Poly Pomona. [Interactive resume](https://seaboose.me/#resume)
 
 I wanted more hands-on experience with detection engineering. Given how much time I spend gaming, anti-cheat seemed like a pretty good place to start.
 
